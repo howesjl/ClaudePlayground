@@ -6,5 +6,7 @@ if [ "${CLAUDE_CODE_REMOTE:-}" != "true" ]; then
   exit 0
 fi
 
-echo "Session start hook running..."
-echo "Environment ready."
+echo "Installing dependencies..."
+npm install
+
+echo "Session start complete."
